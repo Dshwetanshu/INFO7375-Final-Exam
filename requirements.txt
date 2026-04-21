@@ -1,0 +1,11 @@
+# Core RL pipeline
+numpy>=1.24
+matplotlib>=3.7
+requests>=2.31
+
+# Notebook environment
+jupyter>=1.0
+ipykernel>=6.25
+
+# Optional: only needed to regenerate the PDF report
+# reportlab>=4.0
